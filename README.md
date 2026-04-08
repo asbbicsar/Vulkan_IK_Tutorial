@@ -1,8 +1,8 @@
-# Vulkan FEM Simulation
+# Vulkan IK Tutorial Simulation
 
-이 프로젝트는 Vulkan API를 사용하여 구현한 FEM 방식의 물리 시뮬레이션입니다. 저장소 용량 최적화와 이식성을 위해 Vulkan SDK는 포함되어 있지 않으며, 환경 변수를 통해 로컬 SDK를 참조합니다.
+이 프로젝트는 Vulkan API를 사용하여 구현한 Inverse Kinematics(IK) Tutorial 프로그램입니다. 저장소 용량 최적화와 이식성을 위해 Vulkan SDK는 포함되어 있지 않으며, 환경 변수를 통해 로컬 SDK를 참조합니다.
 
-This project is a sphere simulation implemented by Mass-Spring method using the Vulkan API. To optimize storage space and portability, the Vulkan SDK is not included, and the local SDK is referenced via environment variables.
+This project is a Inverse Kinematics(IK) Tutorial program using the Vulkan API. To optimize storage space and portability, the Vulkan SDK is not included, and the local SDK is referenced via environment variables.
 
 ---
 
