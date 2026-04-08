@@ -1,4 +1,4 @@
-# Vulkan IK Tutorial Simulation
+# Vulkan IK Tutorial Program
 
 이 프로젝트는 Vulkan API를 사용하여 구현한 Inverse Kinematics(IK) Tutorial 프로그램입니다. 저장소 용량 최적화와 이식성을 위해 Vulkan SDK는 포함되어 있지 않으며, 환경 변수를 통해 로컬 SDK를 참조합니다.
 
